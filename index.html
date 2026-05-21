@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>GYM24</title>
+
+    <!-- NORMALIZE -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+
+    <!-- GOOGLE FONTS -->
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+
+    <link
+      rel="stylesheet"
+      href="./css/styles.css"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="header">
+      <div class="container">
+        <a href="./index.html">
+          <img
+            src="./images/logo.png"
+            alt="Логотип GYM24"
+            width="120"
+          />
+        </a>
+
+        <!-- BURGER -->
+
+        <button
+          type="button"
+          class="menu-button"
+          data-menu-open
+        >
+          ☰
+        </button>
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#about">Про нас</a></li>
+
+            <li><a href="#advantages">Переваги</a></li>
+
+            <li><a href="#trainers">Тренери</a></li>
+
+            <li><a href="#membership">Абонементи</a></li>
+
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+
+    <div class="mobile-menu" data-menu>
+      <button
+        type="button"
+        class="close-menu"
+        data-menu-close
+      >
+        ✕
+      </button>
+
+      <ul>
+        <li><a href="#about">Про нас</a></li>
+
+        <li><a href="#advantages">Переваги</a></li>
+
+        <li><a href="#trainers">Тренери</a></li>
+
+        <li><a href="#membership">Абонементи</a></li>
+
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </div>
+
+    <!-- MAIN -->
+
+    <main>
+      <!-- HERO -->
+
+      <section class="section hero">
+        <div class="container hero-container">
+          <div>
+            <h1 class="hero-title">
+              GYM24 — твій простір для тренувань
+            </h1>
+
+            <p>
+              Сучасний фітнес-клуб із професійними тренерами та комфортними
+              умовами для занять спортом.
+            </p>
+
+            <button type="button">
+              Приєднатися
+            </button>
+          </div>
+
+          <img
+            src="./images/hero-trainer.png"
+            alt="Тренер у спортивному залі"
+            width="700"
+          />
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+
+      <section
+        id="about"
+        class="section"
+      >
+        <div class="container">
+          <h2>Про нас</h2>
+
+          <p>
+            GYM24 — це сучасний спортивний клуб для людей будь-якого рівня
+            підготовки.
+          </p>
+
+          <p>
+            Ми створили комфортний простір для тренувань, де кожен може
+            досягти своїх цілей.
+          </p>
+
+          <img
+            src="./images/gym-interior.png"
+            alt="Інтер'єр спортивного залу"
+            width="700"
+          />
+        </div>
+      </section>
+
+      <!-- ADVANTAGES -->
+
+      <section
+        id="advantages"
+        class="section"
+      >
+        <div class="container">
+          <h2>Наші переваги</h2>
+
+          <ul>
+            <li>
+              <img
+                src="./images/icon-space.png"
+                alt="Великий простір"
+                width="50"
+              />
+
+              <h3>Великий простір</h3>
+
+              <p>
+                Просторі тренувальні зони для комфортних занять.
+              </p>
+            </li>
+
+            <li>
+              <img
+                src="./images/icon-equipment.png"
+                alt="Сучасне обладнання"
+                width="50"
+              />
+
+              <h3>Сучасне обладнання</h3>
+
+              <p>
+                Нові тренажери для ефективних тренувань.
+              </p>
+            </li>
+
+            <li>
+              <img
+                src="./images/icon-zones.png"
+                alt="Тренувальні зони"
+                width="50"
+              />
+
+              <h3>Різні тренувальні зони</h3>
+
+              <p>
+                Кардіо, силові та функціональні зони.
+              </p>
+            </li>
+
+            <li>
+              <img
+                src="./images/icon-clock.png"
+                alt="Графік роботи"
+                width="50"
+              />
+
+              <h3>Гнучкий графік</h3>
+
+              <p>
+                Працюємо щодня для вашої зручності.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- TRAINING PLANS -->
+       <section
+  id="plans"
+  class="section"
+>
+  <div class="container">
+    <h2>
+      Плани тренувань
+    </h2>
+
+    <div class="plans-list">
+      <article class="plan-card">
+        <h3>Силові</h3>
+
+        <p>
+          Тренування для набору м'язової маси та сили.
+        </p>
+      </article>
+
+      <article class="plan-card">
+        <h3>Кардіо</h3>
+
+        <p>
+          Програми для витривалості та спалювання калорій.
+        </p>
+      </article>
+
+      <article class="plan-card">
+        <h3>Функціональні</h3>
+
+        <p>
+          Комплексні вправи для всього тіла.
+        </p>
+      </article>
+
+      <article class="plan-card">
+        <h3>Фітнес</h3>
+
+        <p>
+          Щоденні тренування для підтримки форми.
+        </p>
+      </article>
+
+      <article class="plan-card">
+        <h3>CrossFit</h3>
+
+        <p>
+          Інтенсивні навантаження для розвитку сили.
+        </p>
+      </article>
+
+      <article class="plan-card">
+        <h3>Stretching</h3>
+
+        <p>
+          Вправи для гнучкості та відновлення.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <!-- TRAINERS -->
+
+      <section
+        id="trainers"
+        class="section"
+      >
+        <div class="container">
+          <h2>Наші тренери</h2>
+
+          <ul>
+            <li>
+              <img
+                src="./images/trainer-victoria.png"
+                alt="Тренер Вікторія"
+                width="250"
+              />
+
+              <h3>Вікторія</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-elizabeth.png"
+                alt="Тренер Єлизавета"
+                width="250"
+              />
+
+              <h3>Єлизавета</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-ivan.png"
+                alt="Тренер Іван"
+                width="250"
+              />
+
+              <h3>Іван</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-lyudmila.png"
+                alt="Тренер Людмила"
+                width="250"
+              />
+
+              <h3>Людмила</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-evgeny.png"
+                alt="Тренер Євгеній"
+                width="250"
+              />
+
+              <h3>Євгеній</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-anatoly.png"
+                alt="Тренер Анатолій"
+                width="250"
+              />
+
+              <h3>Анатолій</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-victor.png"
+                alt="Тренер Віктор"
+                width="250"
+              />
+
+              <h3>Віктор</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+</div>
+            </li>
+
+            <li>
+              <img
+                src="./images/trainer-maria.png"
+                alt="Тренер Марія"
+                width="250"
+              />
+
+              <h3>Марія</h3>
+              <div class="trainer-socials">
+  <img
+    src="./images/icon-instagram.png"
+    alt="Instagram"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-facebook.png"
+    alt="Facebook"
+    width="35"
+  />
+
+  <img
+    src="./images/icon-youtube.png"
+    alt="YouTube"
+    width="35"
+  />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- MEMBERSHIP -->
+
+      <section
+        id="membership"
+        class="section"
+      >
+        <div class="container">
+          <h2>Абонементи</h2>
+
+          <div class="membership-list">
+            <article>
+              <h3>Basic</h3>
+
+              <ul>
+                <li>Доступ до тренажерного залу</li>
+
+                <li>Роздягальня та душ</li>
+              </ul>
+            </article>
+
+            <article>
+              <h3>Premium</h3>
+
+              <ul>
+                <li>Персональний тренер</li>
+
+                <li>Усі тренувальні зони</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+
+      <section class="section">
+        <div class="container">
+          <h2>Запис на тренування</h2>
+
+          <form>
+            <div>
+              <label for="user-name">Ваше ім'я</label>
+
+              <input
+                type="text"
+                id="user-name"
+                name="user-name"
+                placeholder="Введіть ім'я"
+              />
+            </div>
+
+            <div>
+              <label for="user-phone">Телефон</label>
+
+              <input
+                type="tel"
+                id="user-phone"
+                name="user-phone"
+                placeholder="+380 XX XXX XX XX"
+              />
+            </div>
+
+            <div>
+              <label for="user-email">Email</label>
+
+              <input
+                type="email"
+                id="user-email"
+                name="user-email"
+                placeholder="example@gmail.com"
+              />
+            </div>
+
+            <div>
+              <label for="user-message">Коментар</label>
+
+              <textarea
+                id="user-message"
+                name="user-message"
+                placeholder="Ваш коментар"
+              ></textarea>
+            </div>
+
+            <button type="submit">
+              Відправити
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer
+      id="contacts"
+      class="footer"
+    >
+      <div class="container">
+        <h2>Контакти</h2>
+
+        <address>
+          <ul>
+            <li>
+              <a href="tel:+380991112233">
+                +38 099 111 22 33
+              </a>
+            </li>
+
+            <li>
+              <a href="mailto:gym24@gmail.com">
+                gym24@gmail.com
+              </a>
+            </li>
+          </ul>
+        </address>
+
+        <p>
+          © 2026 GYM24. Всі права захищені.
+        </p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+
+    <script src="./js/mobile-menu.js"></script>
+  </body>
+</html>
